@@ -62,3 +62,27 @@ capa, seção, grade... */
     color: #ffb27a;
     margin-right: var(--espaco-1);
 }
+
+.secao{
+    padding-top: var(--espaco-12);
+}
+
+.secao:last-child{
+    padding-bottom: var(--espaco-12);
+}
+
+.secao_titulo{
+    font-size: 1.75rem;
+    font-weight: 800;
+    margin-bottom: var(--espaco-6);
+}
+
+.secao_titulo::after{
+    content: "";
+    display: block;
+    width: 3rem;
+    height: 0.25rem;
+    margin-top: var(--espaco-2);
+    border-radius: var(--raio-pilula);
+    background-color: var(--cor-brasa);
+}
