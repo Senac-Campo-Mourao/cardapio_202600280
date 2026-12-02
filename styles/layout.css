@@ -9,9 +9,16 @@ capa, seção, grade... */
     color: var(--cor-branco);
 }
 
-.topo_conteudo{
+.topo_conteudo {
     display: flex;
     justify-content: space-between;
     align-items: center;
     height: 4rem;
+}
+
+/* Barra de Categorias */
+.categorias {
+    background-color: var(--cor-branco);
+    border-bottom: 1px solid var(--cor-borda);
+    color: var(--cor-texto)
 }
