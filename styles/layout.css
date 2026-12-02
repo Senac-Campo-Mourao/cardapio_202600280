@@ -31,3 +31,34 @@ capa, seção, grade... */
     overflow-x: auto;
     scrollbar-width: none;
 }
+
+.capa {
+    background-image: linear-gradient(to top, rgba(35,26,22,0.92),
+    rgba(35,26,22,0.35)), url("../img/capa.jpg");
+    background-size: cover;
+    background-position: center;
+    color: var(--cor-branco);
+    padding: var(--espaco-12) 0 var(--espaco-8);
+}
+
+.capa_titulo{
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    font-weight: 800;
+}
+
+.capa_descricao{
+    max-width: 36rem;
+    color: rgba(255,255,255, 0.85);
+}
+
+.capa_infos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espaco-4);
+    font-weight: 600;
+}
+
+.capa_infos i {
+    color: #ffb27a;
+    margin-right: var(--espaco-1);
+}

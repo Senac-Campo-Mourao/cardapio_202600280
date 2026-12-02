@@ -1,0 +1,29 @@
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--espaco-2);
+    font-family: var(--font-titulo);
+    font-size: 1.5rem;
+    font-width: 800;
+}
+
+.logo i {
+    color: var(--cor-brasa);
+}
+
+.categoria {
+    flex-shrink: 0;
+    padding: var(--espaco-2) var(--espaco-4);
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-pilula);
+    transition: background-color 0.15s ease, color 0.15s ease, 
+    border-color 0.15s ease;
+}
+
+.categoria:hover{
+    color: var(--cor-branco);
+    background-color: var(--cor-brasa);
+    border-color: var(--cor-brasa);
+}
