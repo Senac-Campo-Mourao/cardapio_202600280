@@ -1,0 +1,17 @@
+/* grandes regiões da pagina: topo, categoria, 
+capa, seção, grade... */
+
+.topo {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--cor-carvao);
+    color: var(--cor-branco);
+}
+
+.topo_conteudo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 4rem;
+}

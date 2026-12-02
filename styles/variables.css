@@ -1,0 +1,28 @@
+:root {
+
+    /* Cores */
+    --cor-fundo: #fbf6ef;
+    --cor-texto: #2a1f1a;
+    --cor-carvao: #231a16;
+    --cor-branco: #ffffff;
+
+
+    /* Fontes */
+    --font-titulo: "Bricolage Grotesque", sans-serif;
+    --font-text: "Open Sans", sans-serif;
+
+    /* Espaçamentos */
+    --espaco-1: 0.25rem;
+    --espaco-2: 0.5rem;
+    --espaco-3: 0.75rem;
+    --espaco-4: 1rem;
+    --espaco-6: 1.5rem;
+    --espaco-8: 2rem;
+    --espaco-12: 3rem;
+
+    /* Formas e medidas */
+    --altura-topo: 8.5rem;
+    --raio: 1rem;
+    --largura-max: 72rem;
+    --raio-pilula: 999px;
+}

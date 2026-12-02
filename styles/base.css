@@ -1,0 +1,27 @@
+/* Estilos gerais, corpo da pagina, tipografia e utilitarios */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--altura-topo);
+}
+
+body {
+    font-family: var(--font-text);
+    color: var(--cor-text);
+    background-color: var(--cor-fundo);
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-titulo);
+    line-height: 1.15;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--largura-max);
+    margin: 0 auto;
+    padding: 0 var(--espaco-4);
+}
